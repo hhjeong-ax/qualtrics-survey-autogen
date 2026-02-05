@@ -1,0 +1,9 @@
+{
+  "surveyName": "Leadgen Template (WIP)",
+  "embeddedData": {
+    "client": "고객사명",
+    "purpose": "목적을 기재",
+    "service_name": "서비스명",
+    "survey_id": "12345"
+  }
+}

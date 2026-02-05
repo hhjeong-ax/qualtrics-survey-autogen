@@ -1,0 +1,2214 @@
+{
+    "SurveyEntry": {
+      "SurveyID": "SV_5peZJZ9NUWpiiFw",
+      "SurveyName": "Leadgen Template (WIP)",
+      "SurveyDescription": null,
+      "SurveyOwnerID": "UR_27EkhNThImfGLgq",
+      "SurveyBrandID": "remember",
+      "DivisionID": null,
+      "SurveyLanguage": "KO",
+      "SurveyActiveResponseSet": "RS_2fx5t7cROWxOgS2",
+      "SurveyStatus": "Inactive",
+      "SurveyStartDate": "0000-00-00 00:00:00",
+      "SurveyExpirationDate": "0000-00-00 00:00:00",
+      "SurveyCreationDate": "2026-02-04 22:35:43",
+      "CreatorID": "UR_27EkhNThImfGLgq",
+      "LastModified": "2026-02-05 04:39:12",
+      "LastAccessed": "0000-00-00 00:00:00",
+      "LastActivated": "0000-00-00 00:00:00",
+      "Deleted": null
+    },
+    "SurveyElements": [
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "BL",
+        "PrimaryAttribute": "Survey Blocks",
+        "SecondaryAttribute": null,
+        "TertiaryAttribute": null,
+        "Payload": [
+          {
+            "Type": "Default",
+            "Description": "기본 질문 블록",
+            "ID": "BL_8Hc6sM6vFmSvEHA",
+            "BlockElements": [
+              {
+                "Type": "Question",
+                "QuestionID": "QID1"
+              },
+              {
+                "Type": "Page Break"
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID2"
+              }
+            ]
+          },
+          {
+            "Type": "Trash",
+            "Description": "휴지통/사용되지 않은 질문",
+            "ID": "BL_5unmveZqAdmUmKq"
+          },
+          {
+            "Type": "Standard",
+            "SubType": "",
+            "Description": "SQ1",
+            "ID": "BL_8BmNvya5rcf9G6i",
+            "BlockElements": [
+              {
+                "Type": "Question",
+                "QuestionID": "QID3"
+              }
+            ]
+          },
+          {
+            "Type": "Standard",
+            "SubType": "",
+            "Description": "SQ2",
+            "ID": "BL_3rbs1WqYKDLfL38",
+            "BlockElements": [
+              {
+                "Type": "Question",
+                "QuestionID": "QID4"
+              }
+            ]
+          },
+          {
+            "Type": "Standard",
+            "SubType": "",
+            "Description": "SQ3",
+            "ID": "BL_3lAx3wOlgz10Zmu",
+            "BlockElements": [
+              {
+                "Type": "Question",
+                "QuestionID": "QID5"
+              }
+            ]
+          },
+          {
+            "Type": "Standard",
+            "SubType": "",
+            "Description": "SQ4",
+            "ID": "BL_cvgcPCVXkF8UL30",
+            "BlockElements": [
+              {
+                "Type": "Question",
+                "QuestionID": "QID6"
+              }
+            ]
+          },
+          {
+            "Type": "Standard",
+            "SubType": "",
+            "Description": "SQ5",
+            "ID": "BL_8j1cRIS5cijv50a",
+            "BlockElements": [
+              {
+                "Type": "Question",
+                "QuestionID": "QID7"
+              }
+            ]
+          },
+          {
+            "Type": "Standard",
+            "SubType": "",
+            "Description": "QUESTIONS",
+            "ID": "BL_b3CHTqRwIZm6NCe",
+            "BlockElements": [
+              {
+                "Type": "Question",
+                "QuestionID": "QID8",
+                "SkipLogic": [
+                  {
+                    "SkipLogicID": 2,
+                    "ChoiceLocator": "q://QID8/SelectableChoice/4",
+                    "Condition": "Selected",
+                    "SkipToDestination": "ENDOFBLOCK",
+                    "Locator": "q://QID8/SelectableChoice/4",
+                    "SkipToDescription": "본 질문 <strong>스크린 아웃</strong>  <strong>선택됨</strong>",
+                    "Description": "조건: <strong title=\"스크린 아웃\">스크린 아웃</strong> <strong>선택됨</strong>. 다음으로 건너뛰기: <strong>블록의 끝</strong>.",
+                    "QuestionID": "QID8"
+                  }
+                ]
+              },
+              {
+                "Type": "Page Break"
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID9"
+              },
+              {
+                "Type": "Page Break"
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID10"
+              },
+              {
+                "Type": "Page Break"
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID11"
+              },
+              {
+                "Type": "Page Break"
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID12"
+              },
+              {
+                "Type": "Page Break"
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID13"
+              },
+              {
+                "Type": "Page Break"
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID14"
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID15"
+              },
+              {
+                "Type": "Page Break"
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID16"
+              },
+              {
+                "Type": "Page Break"
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID17"
+              }
+            ]
+          },
+          {
+            "Type": "Standard",
+            "SubType": "",
+            "Description": "P1. 의향",
+            "ID": "BL_3CSd1UWiQIdckKO",
+            "BlockElements": [
+              {
+                "Type": "Question",
+                "QuestionID": "QID18",
+                "SkipLogic": [
+                  {
+                    "SkipLogicID": 3,
+                    "ChoiceLocator": "q://QID18/SelectableChoice/2",
+                    "Condition": "Selected",
+                    "SkipToDestination": "ENDOFBLOCK",
+                    "Locator": "q://QID18/SelectableChoice/2",
+                    "SkipToDescription": "고객사 제품 홍보 + 의향 묻기 <strong>No</strong>  <strong>선택됨</strong>",
+                    "Description": "조건: <strong title=\"No\">No</strong> <strong>선택됨</strong>. 다음으로 건너뛰기: <strong>블록의 끝</strong>.",
+                    "QuestionID": "QID18"
+                  }
+                ]
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID19"
+              }
+            ]
+          },
+          {
+            "Type": "Standard",
+            "SubType": "",
+            "Description": "COLLECT_INFO",
+            "ID": "BL_d5RpBEruapG8M8C",
+            "BlockElements": [
+              {
+                "Type": "Question",
+                "QuestionID": "QID20"
+              },
+              {
+                "Type": "Page Break"
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID21"
+              },
+              {
+                "Type": "Page Break"
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID22"
+              },
+              {
+                "Type": "Page Break"
+              },
+              {
+                "Type": "Question",
+                "QuestionID": "QID23"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "FL",
+        "PrimaryAttribute": "Survey Flow",
+        "SecondaryAttribute": null,
+        "TertiaryAttribute": null,
+        "Payload": {
+          "Type": "Root",
+          "FlowID": "FL_1",
+          "Flow": [
+            {
+              "Type": "EmbeddedData",
+              "FlowID": "FL_25",
+              "EmbeddedData": [
+                {
+                  "Description": "euid",
+                  "Type": "Recipient",
+                  "Field": "euid",
+                  "VariableType": "String",
+                  "DataVisibility": [],
+                  "AnalyzeText": false
+                },
+                {
+                  "Description": "client",
+                  "Type": "Custom",
+                  "Field": "client",
+                  "VariableType": "String",
+                  "DataVisibility": [],
+                  "AnalyzeText": false,
+                  "Value": "고객사명"
+                },
+                {
+                  "Description": "purpose",
+                  "Type": "Custom",
+                  "Field": "purpose",
+                  "VariableType": "String",
+                  "DataVisibility": [],
+                  "AnalyzeText": false,
+                  "Value": "목적을 기재"
+                },
+                {
+                  "Description": "service_name",
+                  "Type": "Custom",
+                  "Field": "service_name",
+                  "VariableType": "String",
+                  "DataVisibility": [],
+                  "AnalyzeText": false,
+                  "Value": "${config.embeddedData.survey_name}"
+                },
+                {
+                  "Description": "survey_id",
+                  "Type": "Custom",
+                  "Field": "survey_id",
+                  "VariableType": "String",
+                  "DataVisibility": [],
+                  "AnalyzeText": false,
+                  "Value": "undefined"
+                }
+              ]
+            },
+            {
+              "Type": "Block",
+              "ID": "BL_8Hc6sM6vFmSvEHA",
+              "FlowID": "FL_2",
+              "Autofill": []
+            },
+            {
+              "Type": "Standard",
+              "ID": "BL_8BmNvya5rcf9G6i",
+              "FlowID": "FL_3",
+              "Autofill": []
+            },
+            {
+              "Type": "Branch",
+              "FlowID": "FL_14",
+              "Description": "New Branch",
+              "BranchLogic": {
+                "Type": "BooleanExpression"
+              },
+              "Flow": [
+                {
+                  "Type": "WebService",
+                  "FlowID": "FL_15",
+                  "URL": "https://survey-api.rememberapp.co.kr/webhooks/abandon",
+                  "Method": "POST",
+                  "RequestParams": [],
+                  "EditBodyParams": [
+                    {
+                      "key": "form_url",
+                      "value": "${e://Field/Q_URL}"
+                    },
+                    {
+                      "key": "euid",
+                      "value": "지금 값 설정${e://Field/euid}"
+                    },
+                    {
+                      "key": "form_type",
+                      "value": "qualtrics"
+                    }
+                  ],
+                  "Body": {
+                    "form_url": "${e://Field/Q_URL}",
+                    "euid": "지금 값 설정${e://Field/euid}",
+                    "form_type": "qualtrics"
+                  },
+                  "ContentType": "application/json",
+                  "Headers": [
+                    {
+                      "key": "Authorization",
+                      "value": "Token token=d9a0f1beb78921b176981154232d6a52"
+                    }
+                  ],
+                  "ResponseMap": [],
+                  "FireAndForget": false,
+                  "SchemaVersion": 0,
+                  "StringifyValues": true
+                },
+                {
+                  "Type": "EndSurvey",
+                  "FlowID": "FL_16",
+                  "EndingType": "Advanced",
+                  "Options": {
+                    "Advanced": "true",
+                    "SurveyTermination": "Redirect",
+                    "EOSRedirectURL": "https://research.rememberapp.co.kr/surveys/${e://Field/survey_id}/abandon/ineligible",
+                    "IgnoreResponse": "Yes",
+                    "CountQuotas": "No",
+                    "AnonymizeResponse": "Yes",
+                    "Screenout": "Yes",
+                    "ScreenOutName": "대상 조건 부합하지 않음"
+                  }
+                }
+              ]
+            },
+            {
+              "Type": "Standard",
+              "ID": "BL_3rbs1WqYKDLfL38",
+              "FlowID": "FL_4",
+              "Autofill": []
+            },
+            {
+              "Type": "Standard",
+              "ID": "BL_3lAx3wOlgz10Zmu",
+              "FlowID": "FL_5",
+              "Autofill": []
+            },
+            {
+              "Type": "Standard",
+              "ID": "BL_cvgcPCVXkF8UL30",
+              "FlowID": "FL_6",
+              "Autofill": []
+            },
+            {
+              "Type": "Standard",
+              "ID": "BL_8j1cRIS5cijv50a",
+              "FlowID": "FL_7",
+              "Autofill": []
+            },
+            {
+              "Type": "Standard",
+              "ID": "BL_b3CHTqRwIZm6NCe",
+              "FlowID": "FL_8",
+              "Autofill": []
+            },
+            {
+              "Type": "Branch",
+              "FlowID": "FL_17",
+              "Description": "New Branch",
+              "BranchLogic": {
+                "Type": "BooleanExpression"
+              },
+              "Flow": [
+                {
+                  "Type": "WebService",
+                  "FlowID": "FL_24",
+                  "URL": "https://survey-api.rememberapp.co.kr/webhooks/abandon",
+                  "Method": "POST",
+                  "RequestParams": [],
+                  "EditBodyParams": [
+                    {
+                      "key": "form_url",
+                      "value": "${e://Field/Q_URL}"
+                    },
+                    {
+                      "key": "euid",
+                      "value": "${e://Field/euid}지금 값 설정"
+                    },
+                    {
+                      "key": "form_type",
+                      "value": "qualtrics"
+                    }
+                  ],
+                  "Body": {
+                    "form_url": "${e://Field/Q_URL}",
+                    "euid": "${e://Field/euid}지금 값 설정",
+                    "form_type": "qualtrics"
+                  },
+                  "ContentType": "application/json",
+                  "Headers": [
+                    {
+                      "key": "Authorization",
+                      "value": "Token token=d9a0f1beb78921b176981154232d6a52"
+                    }
+                  ],
+                  "ResponseMap": [],
+                  "FireAndForget": false,
+                  "SchemaVersion": 0,
+                  "StringifyValues": true
+                },
+                {
+                  "Type": "EndSurvey",
+                  "FlowID": "FL_26",
+                  "EndingType": "Advanced",
+                  "Options": {
+                    "Advanced": "true",
+                    "SurveyTermination": "Redirect",
+                    "EOSRedirectURL": "https://research.rememberapp.co.kr/survey/${e://Field/survey_id}/abandon/ineligible",
+                    "IgnoreResponse": "Yes",
+                    "CountQuotas": "No",
+                    "AnonymizeResponse": "Yes",
+                    "Screenout": "Yes",
+                    "ScreenOutName": "니즈 없음"
+                  }
+                }
+              ]
+            },
+            {
+              "Type": "Standard",
+              "ID": "BL_3CSd1UWiQIdckKO",
+              "FlowID": "FL_9",
+              "Autofill": []
+            },
+            {
+              "Type": "Branch",
+              "FlowID": "FL_11",
+              "Description": "New Branch",
+              "BranchLogic": {
+                "0": {
+                  "0": {
+                    "LogicType": "Question",
+                    "QuestionID": "QID18",
+                    "QuestionIsInLoop": "no",
+                    "ChoiceLocator": "q://QID18/SelectableChoice/2",
+                    "Operator": "Selected",
+                    "QuestionIDFromLocator": "QID18",
+                    "LeftOperand": "q://QID18/SelectableChoice/2",
+                    "Type": "Expression",
+                    "Description": "<span class=\"ConjDesc\">만약</span> <span class=\"QuestionDesc\">고객사 제품 홍보 + 의향 묻기</span> <span class=\"LeftOpDesc\">No</span> <span class=\"OpDesc\">선택됨</span> "
+                  },
+                  "1": {
+                    "LogicType": "Question",
+                    "QuestionID": "QID19",
+                    "QuestionIsInLoop": "no",
+                    "ChoiceLocator": "q://QID19/SelectableChoice/2",
+                    "Operator": "Selected",
+                    "QuestionIDFromLocator": "QID19",
+                    "LeftOperand": "q://QID19/SelectableChoice/2",
+                    "Type": "Expression",
+                    "Description": "<span class=\"ConjDesc\">또는</span> <span class=\"QuestionDesc\">Qualtrics.SurveyEngine.addOnReady(function()\n{\n    /* 안내문 수정 영역 */\n    const 개인정보를_제공받는_자 = \"(주)웅진씽크빅\";\n    const 수집하는_개인정보_항목 = \"명함정보(회사명, 부서명, 직급, 성함, 전화번호, 이메일주소), 입력정보(회사명, 부서명, 직급, 성함, 전화번호, 이...</span> <span class=\"LeftOpDesc\">(설문 종료) 아니요, 동의하지 않습니다.</span> <span class=\"OpDesc\">선택됨</span> ",
+                    "Conjuction": "Or"
+                  },
+                  "Type": "If"
+                },
+                "Type": "BooleanExpression"
+              },
+              "Flow": [
+                {
+                  "Type": "WebService",
+                  "FlowID": "FL_19",
+                  "URL": "https://survey-api.rememberapp.co.kr/webhooks?action_type=submit_sub",
+                  "Method": "POST",
+                  "RequestParams": [],
+                  "EditBodyParams": [
+                    {
+                      "key": "form_url",
+                      "value": "${e://Field/Q_URL}"
+                    },
+                    {
+                      "key": "euid",
+                      "value": "${e://Field/euid}"
+                    },
+                    {
+                      "key": "form_type",
+                      "value": "qualtrics"
+                    }
+                  ],
+                  "Body": {
+                    "form_url": "${e://Field/Q_URL}",
+                    "euid": "${e://Field/euid}",
+                    "form_type": "qualtrics"
+                  },
+                  "ContentType": "application/json",
+                  "Headers": [
+                    {
+                      "key": "Authorization",
+                      "value": "Token token=d9a0f1beb78921b176981154232d6a52"
+                    }
+                  ],
+                  "ResponseMap": [],
+                  "FireAndForget": false,
+                  "SchemaVersion": 0,
+                  "StringifyValues": true
+                },
+                {
+                  "Type": "EndSurvey",
+                  "FlowID": "FL_20",
+                  "EndingType": "Advanced",
+                  "Options": {
+                    "Advanced": "true",
+                    "SurveyTermination": "Redirect",
+                    "EOSRedirectURL": "https://research.rememberapp.co.kr/surveys/${e://Field/survey_id}/abandon/partial",
+                    "IgnoreResponse": "Yes",
+                    "CountQuotas": "No",
+                    "AnonymizeResponse": "Yes",
+                    "Screenout": "Yes",
+                    "ScreenOutName": "의향 없음"
+                  }
+                }
+              ]
+            },
+            {
+              "Type": "Standard",
+              "ID": "BL_d5RpBEruapG8M8C",
+              "FlowID": "FL_10",
+              "Autofill": []
+            },
+            {
+              "Type": "EndSurvey",
+              "FlowID": "FL_13",
+              "EndingType": "Advanced",
+              "Options": {
+                "Advanced": "true",
+                "SurveyTermination": "Redirect",
+                "EOSRedirectURL": "https://research.rememberapp.co.kr/surveys/${e://Field/survey_id}/complete"
+              }
+            }
+          ],
+          "Properties": {
+            "Count": 26
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "PL",
+        "PrimaryAttribute": "Preview Link",
+        "SecondaryAttribute": null,
+        "TertiaryAttribute": null,
+        "Payload": {
+          "PreviewType": "Brand",
+          "PreviewID": "3dcbec48-60e1-4dcc-9fd4-6282a6bb9cd3"
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "PROJ",
+        "PrimaryAttribute": "CORE",
+        "SecondaryAttribute": null,
+        "TertiaryAttribute": "1.1.0",
+        "Payload": {
+          "ProjectCategory": "CORE",
+          "SchemaVersion": "1.1.0"
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "QC",
+        "PrimaryAttribute": "Survey Question Count",
+        "SecondaryAttribute": "23",
+        "TertiaryAttribute": null,
+        "Payload": null
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "QG",
+        "PrimaryAttribute": "QG_1qF3wFzteoa5IGS",
+        "SecondaryAttribute": "기본 쿼터 그룹",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "ID": "QG_1qF3wFzteoa5IGS",
+          "Name": "기본 쿼터 그룹",
+          "Selected": true,
+          "MultipleMatch": "PlaceInAll",
+          "Public": false,
+          "Quotas": []
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "QGO",
+        "PrimaryAttribute": "QGO_QuotaGroupOrder",
+        "SecondaryAttribute": null,
+        "TertiaryAttribute": null,
+        "Payload": [
+          "QG_1qF3wFzteoa5IGS"
+        ]
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "RS",
+        "PrimaryAttribute": "RS_2fx5t7cROWxOgS2",
+        "SecondaryAttribute": "기본 응답 세트",
+        "TertiaryAttribute": null,
+        "Payload": null
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SC",
+        "PrimaryAttribute": "Screen-Out",
+        "SecondaryAttribute": null,
+        "TertiaryAttribute": null,
+        "Payload": {
+          "FL_16": 0,
+          "ID": "Screen-Out",
+          "FL_20": 1,
+          "FL_26": 0
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SCO",
+        "PrimaryAttribute": "Scoring",
+        "SecondaryAttribute": null,
+        "TertiaryAttribute": null,
+        "Payload": {
+          "ScoringCategories": [],
+          "ScoringCategoryGroups": [],
+          "ScoringSummaryCategory": null,
+          "ScoringSummaryAfterQuestions": 0,
+          "ScoringSummaryAfterSurvey": 0,
+          "DefaultScoringCategory": null,
+          "AutoScoringCategory": null
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SO",
+        "PrimaryAttribute": "Survey Options",
+        "SecondaryAttribute": null,
+        "TertiaryAttribute": null,
+        "Payload": {
+          "BackButton": "true",
+          "SaveAndContinue": "true",
+          "SurveyProtection": "PublicSurvey",
+          "BallotBoxStuffingPrevention": "true",
+          "NoIndex": "Yes",
+          "SecureResponseFiles": "true",
+          "SurveyExpiration": "None",
+          "SurveyTermination": "DefaultMessage",
+          "Header": "",
+          "Footer": "",
+          "ProgressBarDisplay": "None",
+          "PartialData": "No",
+          "ValidationMessage": null,
+          "PreviousButton": "",
+          "NextButton": "",
+          "SurveyTitle": "[리멤버] 설문 조사",
+          "SkinLibrary": "Qualtrics",
+          "SkinType": "templated",
+          "Skin": {
+            "brandingId": null,
+            "templateId": "*base",
+            "overrides": null
+          },
+          "NewScoring": 1,
+          "SurveyMetaDescription": "리멤버에서 설문에 응답하고 리워드도 챙겨보세요",
+          "EOSMessage": null,
+          "ShowExportTags": "false",
+          "CollectGeoLocation": "false",
+          "PasswordProtection": "No",
+          "AnonymizeResponse": "No",
+          "RefererCheck": "No",
+          "BallotBoxStuffingPreventionBehavior": "DisplayMessage",
+          "BallotBoxStuffingPreventionMessage": "MS_3fmJ10PLP6i1HO3",
+          "BallotBoxStuffingPreventionMessageLibrary": "UR_27EkhNThImfGLgq",
+          "BallotBoxStuffingPreventionURL": null,
+          "RecaptchaV3": "false",
+          "ConfirmStart": false,
+          "AutoConfirmStart": false,
+          "RelevantID": "false",
+          "RelevantIDLockoutPeriod": "+30 days",
+          "UseCustomSurveyLinkCompletedMessage": null,
+          "SurveyLinkCompletedMessage": null,
+          "SurveyLinkCompletedMessageLibrary": null,
+          "ResponseSummary": "No",
+          "EOSMessageLibrary": null,
+          "EOSRedirectURL": null,
+          "EmailThankYou": "false",
+          "ThankYouEmailMessageLibrary": null,
+          "ThankYouEmailMessage": null,
+          "ValidateMessage": "false",
+          "ValidationMessageLibrary": null,
+          "InactiveSurvey": "DisplayMessage",
+          "PartialDeletion": "+2 weeks",
+          "PartialDataCloseAfter": "LastActivity",
+          "InactiveMessageLibrary": "UR_27EkhNThImfGLgq",
+          "InactiveMessage": "MS_i0riZHkK2dxg5XW",
+          "AvailableLanguages": {
+            "KO": []
+          },
+          "SurveyAnalysisDisabled": true,
+          "SurveyName": "Leadgen Template (WIP)"
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID1",
+        "SecondaryAttribute": "시작에 앞서, 회원님이 본 설문에 적합한 대상인지 확인하기 위한 몇 가지 ",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "시작에 앞서, 회원님이 본 설문에 <span style=\"color:#3498db;\"><strong>적합한 대상</strong></span>인지 확인하기 위한 <strong>몇 가지 간단한 질문</strong>을 드리겠습니다.<br>",
+          "DefaultChoices": false,
+          "DataExportTag": "INTRO",
+          "QuestionID": "QID1",
+          "QuestionType": "DB",
+          "Selector": "TB",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "시작에 앞서, 회원님이 본 설문에 적합한 대상인지 확인하기 위한 몇 가지 간단한 질문을 드리겠습니다.",
+          "ChoiceOrder": [],
+          "Validation": {
+            "Settings": {
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID10",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "P1-2",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID10",
+          "DisplayLogic": {
+            "0": {
+              "0": {
+                "ChoiceLocator": "q://QID8/SelectableChoice/1",
+                "Description": "<span class=\"ConjDesc\">만약</span> <span class=\"QuestionDesc\">본 질문</span> <span class=\"LeftOpDesc\">선택 1</span> <span class=\"OpDesc\">선택됨</span> ",
+                "LeftOperand": "q://QID8/SelectableChoice/1",
+                "LogicType": "Question",
+                "Operator": "Selected",
+                "QuestionID": "QID8",
+                "QuestionIDFromLocator": "QID8",
+                "QuestionIsInLoop": "no",
+                "Type": "Expression"
+              },
+              "Type": "If"
+            },
+            "Type": "BooleanExpression",
+            "inPage": false
+          },
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID11",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "P1-3",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID11",
+          "DisplayLogic": {
+            "0": {
+              "0": {
+                "ChoiceLocator": "q://QID8/SelectableChoice/1",
+                "Description": "<span class=\"ConjDesc\">만약</span> <span class=\"QuestionDesc\">본 질문</span> <span class=\"LeftOpDesc\">선택 1</span> <span class=\"OpDesc\">선택됨</span> ",
+                "LeftOperand": "q://QID8/SelectableChoice/1",
+                "LogicType": "Question",
+                "Operator": "Selected",
+                "QuestionID": "QID8",
+                "QuestionIDFromLocator": "QID8",
+                "QuestionIsInLoop": "no",
+                "Type": "Expression"
+              },
+              "Type": "If"
+            },
+            "Type": "BooleanExpression",
+            "inPage": false
+          },
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID12",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "P2-1",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID12",
+          "DisplayLogic": {
+            "0": {
+              "0": {
+                "ChoiceLocator": "q://QID8/SelectableChoice/2",
+                "Description": "<span class=\"ConjDesc\">만약</span> <span class=\"QuestionDesc\">본 질문</span> <span class=\"LeftOpDesc\">선택 2</span> <span class=\"OpDesc\">선택됨</span> ",
+                "LeftOperand": "q://QID8/SelectableChoice/2",
+                "LogicType": "Question",
+                "Operator": "Selected",
+                "QuestionID": "QID8",
+                "QuestionIDFromLocator": "QID8",
+                "QuestionIsInLoop": "no",
+                "Type": "Expression"
+              },
+              "Type": "If"
+            },
+            "Type": "BooleanExpression",
+            "inPage": false
+          },
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID13",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "P2-2",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID13",
+          "DisplayLogic": {
+            "0": {
+              "0": {
+                "ChoiceLocator": "q://QID8/SelectableChoice/2",
+                "Description": "<span class=\"ConjDesc\">만약</span> <span class=\"QuestionDesc\">본 질문</span> <span class=\"LeftOpDesc\">선택 2</span> <span class=\"OpDesc\">선택됨</span> ",
+                "LeftOperand": "q://QID8/SelectableChoice/2",
+                "LogicType": "Question",
+                "Operator": "Selected",
+                "QuestionID": "QID8",
+                "QuestionIDFromLocator": "QID8",
+                "QuestionIsInLoop": "no",
+                "Type": "Expression"
+              },
+              "Type": "If"
+            },
+            "Type": "BooleanExpression",
+            "inPage": false
+          },
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID14",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "P2-3",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID14",
+          "DisplayLogic": {
+            "0": {
+              "0": {
+                "ChoiceLocator": "q://QID8/SelectableChoice/2",
+                "Description": "<span class=\"ConjDesc\">만약</span> <span class=\"QuestionDesc\">본 질문</span> <span class=\"LeftOpDesc\">선택 2</span> <span class=\"OpDesc\">선택됨</span> ",
+                "LeftOperand": "q://QID8/SelectableChoice/2",
+                "LogicType": "Question",
+                "Operator": "Selected",
+                "QuestionID": "QID8",
+                "QuestionIDFromLocator": "QID8",
+                "QuestionIsInLoop": "no",
+                "Type": "Expression"
+              },
+              "Type": "If"
+            },
+            "Type": "BooleanExpression",
+            "inPage": false
+          },
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID15",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "P3-1",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID15",
+          "DisplayLogic": {
+            "0": {
+              "0": {
+                "ChoiceLocator": "q://QID8/SelectableChoice/3",
+                "Description": "<span class=\"ConjDesc\">만약</span> <span class=\"QuestionDesc\">본 질문</span> <span class=\"LeftOpDesc\">선택 3</span> <span class=\"OpDesc\">선택됨</span> ",
+                "LeftOperand": "q://QID8/SelectableChoice/3",
+                "LogicType": "Question",
+                "Operator": "Selected",
+                "QuestionID": "QID8",
+                "QuestionIDFromLocator": "QID8",
+                "QuestionIsInLoop": "no",
+                "Type": "Expression"
+              },
+              "Type": "If"
+            },
+            "Type": "BooleanExpression",
+            "inPage": false
+          },
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID16",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "P3-2",
+          "QuestionID": "QID16",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "DisplayLogic": {
+            "0": {
+              "0": {
+                "ChoiceLocator": "q://QID8/SelectableChoice/3",
+                "Description": "<span class=\"ConjDesc\">만약</span> <span class=\"QuestionDesc\">본 질문</span> <span class=\"LeftOpDesc\">선택 3</span> <span class=\"OpDesc\">선택됨</span> ",
+                "LeftOperand": "q://QID8/SelectableChoice/3",
+                "LogicType": "Question",
+                "Operator": "Selected",
+                "QuestionID": "QID8",
+                "QuestionIDFromLocator": "QID8",
+                "QuestionIsInLoop": "no",
+                "Type": "Expression"
+              },
+              "Type": "If"
+            },
+            "Type": "BooleanExpression",
+            "inPage": false
+          },
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID17",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "P3-3",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID17",
+          "DisplayLogic": {
+            "0": {
+              "0": {
+                "ChoiceLocator": "q://QID8/SelectableChoice/3",
+                "Description": "<span class=\"ConjDesc\">만약</span> <span class=\"QuestionDesc\">본 질문</span> <span class=\"LeftOpDesc\">선택 3</span> <span class=\"OpDesc\">선택됨</span> ",
+                "LeftOperand": "q://QID8/SelectableChoice/3",
+                "LogicType": "Question",
+                "Operator": "Selected",
+                "QuestionID": "QID8",
+                "QuestionIDFromLocator": "QID8",
+                "QuestionIsInLoop": "no",
+                "Type": "Expression"
+              },
+              "Type": "If"
+            },
+            "Type": "BooleanExpression",
+            "inPage": false
+          },
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID18",
+        "SecondaryAttribute": "고객사 제품 홍보 + 의향 묻기",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "고객사 제품 홍보 + 의향 묻기",
+          "DefaultChoices": false,
+          "DataExportTag": "P1",
+          "QuestionID": "QID18",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "고객사 제품 홍보 + 의향 묻기",
+          "Choices": {
+            "1": {
+              "Display": "Yes"
+            },
+            "2": {
+              "Display": "No"
+            }
+          },
+          "ChoiceOrder": [
+            1,
+            2
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 3,
+          "NextAnswerId": 1,
+          "RecodeValues": {
+            "1": "1",
+            "2": "2"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID19",
+        "SecondaryAttribute": "개인정보 제3자 제공에 대한 안내 리멤버앤컴퍼니는 아래 목적을 위해 개인",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "<div class=\"survey__container\">\n<h2 class=\"survey__welcome\">개인정보 제3자 제공에 대한 안내</h2>\n\n<div class=\"survey__description\">리멤버앤컴퍼니는 아래 목적을 위해 개인정보 제3자 제공에 대한 안내 및 동의를 수집 중에 있습니다.</div>\n\n<section class=\"info__container\">\n<h3 class=\"info__heading\">[필수] 개인정보 수집 및 이용에 대한 안내</h3>\n\n<div class=\"info__content\">\n<ol>\n\t<li><strong>개인정보를 제공받는 자 : ${e://Field/client}</strong></li>\n\t<li>제공하는 개인정보 항목 : <span>명함정보(회사명, 부서명, 직급, 성함, 전화번호, 이메일주소), 입력정보(회사명, 부서명, 직급, 성함, 전화번호, 이메일주소)</span></li>\n\t<li class=\"bold-text\">개인정보를 제공받는 자의 개인정보 이용 목적 :&nbsp;${e://Field/purpose}</li>\n\t<li><b>개인정보의 보유 및 이용기간: 수집 후 1년</b></li>\n\t<li>동의를 거부할 권리 및 동의 거부에 따른 불이익: 개인정보 제3자 제공과 관련한 위 사항에 대하여 동의를 거부할 수 있습니다. 개인정보 제3자 제공에 대한 동의를 하지 않을 경우는 리멤버 리서치 서비스 참여/이용에 제한이 있습니다.</li>\n</ol>\n</div>\n</section>\n</div>",
+          "DefaultChoices": false,
+          "DataExportTag": "제3자 제공 동의",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "개인정보 제3자 제공에 대한 안내 리멤버앤컴퍼니는 아래 목적을 위해 개인정보 제3자 제공에 대한 안내 및 동의를 수집 중에 있습니다. [필수] 개인정보 수집 및 이용에 대한...",
+          "Choices": {
+            "1": {
+              "Display": "(계속 진행) 예, 동의합니다."
+            },
+            "2": {
+              "Display": "(설문 종료) 아니요, 동의하지 않습니다."
+            }
+          },
+          "ChoiceOrder": [
+            1,
+            2
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 3,
+          "NextAnswerId": 1,
+          "QuestionID": "QID19",
+          "DisplayLogic": {
+            "0": {
+              "0": {
+                "ChoiceLocator": "q://QID18/SelectableChoice/1",
+                "Description": "<span class=\"ConjDesc\">만약</span> <span class=\"QuestionDesc\">고객사 제품 홍보 + 의향 묻기</span> <span class=\"LeftOpDesc\">Yes</span> <span class=\"OpDesc\">선택됨</span> ",
+                "LeftOperand": "q://QID18/SelectableChoice/1",
+                "LogicType": "Question",
+                "Operator": "Selected",
+                "QuestionID": "QID18",
+                "QuestionIDFromLocator": "QID18",
+                "QuestionIsInLoop": "no",
+                "Type": "Expression"
+              },
+              "Type": "If"
+            },
+            "Type": "BooleanExpression",
+            "inPage": false
+          },
+          "RecodeValues": {
+            "1": "1",
+            "2": "2"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID2",
+        "SecondaryAttribute": "개인정보 수집 및 이용에 대한 안내 리멤버앤컴퍼니는 아래 목적을 위해 개",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "<style type=\"text/css\">@import url(\"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.6/dist/web/static/pretendard-dynamic-subset.css\");\n\n.survey__container {\n  max-width: 770px;\n  width: calc(100% - 40px);\n  padding-top: 24px;\n  margin: 0 auto;\n  font-family: \"Pretendard Variable\", Pretendard, -apple-system,\n    BlinkMacSystemFont, system-ui, Roboto, \"Helvetica Neue\", \"Segoe UI\",\n    \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", \"Apple Color Emoji\",\n    \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif;\n}\n\n.survey__welcome {\n  font-size: 20px;\n  line-height: 26px;\n  font-weight: 600;\n  color: #212322;\n  margin: 0 0 20px 0;\n}\n\n.survey__description {\n  font-size: 18px;\n  line-height: 26px;\n  font-weight: 600;\n  color: #61615f;\n}\n\n.info__container {\n  background-color: #f7f7f0;\n  padding: 18px;\n  border-radius: 4px;\n  margin: 20px 0;\n}\n\n.info__heading {\n  all: unset;\n  display: block;\n  font-size: 18px;\n  line-height: 26px;\n  font-weight: 600;\n  margin-bottom: 16px;\n\n  color: #212322;\n}\n.info__content {\n  font-size: 16px;\n  line-height: 24px;\n  font-weight: 400;\n  margin-top: 2px;\n\n  color: #8B8B87;\n}\n\n.info__content ol {\n  margin: unset;\n  padding-left: 24px;\n}\n\n.guide__content {\n  font-size: 14px;\n  line-height: 14px;\n  font-weight: 400;\n  color: #212322;\n}\n</style>\n<div class=\"survey__container\">\n<h2 class=\"survey__welcome\">개인정보 수집 및 이용에 대한 안내</h2>\n\n<div class=\"survey__description\">리멤버앤컴퍼니는 아래 목적을 위해 개인정보를 수집 중에 있습니다.</div>\n\n<section class=\"info__container\">\n<h3 class=\"info__heading\">[필수] 개인정보 수집 및 이용에 대한 안내</h3>\n\n<div class=\"info__content\">\n<ol>\n\t<li>수집하는 개인정보 항목 : <span>{\b수집항목}</span></li>\n\t<li>개인정보 수집/이용 목적\n\t<ol>\n\t\t<li>데이터 검수 및 회원 식별</li>\n\t\t<li>리워드 지급</li>\n\t\t<li>희망자에 한해 서비스 소개/안내/컨설팅</li>\n\t</ol>\n\t</li>\n\t<li><strong>개인정보의 보유 및 이용기간: 수집 후 1년</strong></li>\n\t<li>동의를 거부할 권리 및 동의 거부에 따른 불이익: 개인정보의 수집 및 이용 등과 관련된 위 사항에 대하여 동의 거부할 수 있습니다. 개인정보 수집 및 이용에 대한 동의를 하지 않을 경우, 리멤버 리서치 서비스 참여/이용에 제한이 있습니다.</li>\n</ol>\n</div>\n</section>\n\n<section class=\"guide__container\">\n<div class=\"guide__content\">\n<ul>\n</ul>\n</div>\n</section>\n</div>",
+          "DefaultChoices": false,
+          "DataExportTag": "CONSENT_PRIVACY",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "개인정보 수집 및 이용에 대한 안내 리멤버앤컴퍼니는 아래 목적을 위해 개인정보를 수집 중에 있습니다. [필수] 개인정보 수집 및 이용에 대한 안내 수집하는 개인정보 항목 :...",
+          "Choices": {
+            "1": {
+              "Display": "동의하고 시작하기"
+            }
+          },
+          "ChoiceOrder": [
+            1
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 2,
+          "NextAnswerId": 1,
+          "QuestionID": "QID2",
+          "RecodeValues": {
+            "1": "1"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID20",
+        "SecondaryAttribute": "리워드 지급 및 서비스 안내를 위하여, 아래 정보를 입력해 주세요. *리멤",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "<span style=\"font-size:19px;\">리워드 지급 및&nbsp;<span style=\"color:#3498db;\"><strong>서비스 안내</strong></span>를 위하여,&nbsp;<span style=\"color:#3498db;\"><strong>아래 정보를 입력</strong></span>해 주세요.</span><br>\n<span style=\"font-size:16px;\"><span style=\"color:#e67e22;\"><b>*리멤버에 등록한 명함 정보와 일치하지 않거나, 허위 정보로 응답한 경우에는 리워드가 지급되지 않습니다.</b></span></span>",
+          "DefaultChoices": false,
+          "DataExportTag": "L1",
+          "QuestionType": "TE",
+          "Selector": "FORM",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "리워드 지급 및 서비스 안내를 위하여, 아래 정보를 입력해 주세요. *리멤버에 등록한 명함 정보와 일치하지 않거나, 허위 정보로 응답한 경우에는 리워드가 지급되지 않습니다.",
+          "Choices": {
+            "1": {
+              "Display": "재직 기업명"
+            },
+            "2": {
+              "Display": "재직 부서명"
+            },
+            "3": {
+              "Display": "직급"
+            },
+            "4": {
+              "Display": "성함"
+            },
+            "5": {
+              "Display": "휴대전화번호('-'를 제외한, 숫자 11자리를 입력해주세요)",
+              "TextEntryValidation": "ValidNumber",
+              "TextEntry": "on"
+            },
+            "6": {
+              "Display": "회사 이메일 주소<br />\n<span style=\"color:#e67e22;\"><strong>*회사 메일이 아닌 경우, 리워드가 지급되지 않습니다.<br />\n*명함상 이메일주소로 자료가 전달될 수 있습니다.</strong></span>",
+              "TextEntryValidation": "ValidEmail",
+              "TextEntry": "on"
+            }
+          },
+          "ChoiceOrder": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": null
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 7,
+          "NextAnswerId": 1,
+          "SearchSource": {
+            "AllowFreeResponse": "false"
+          },
+          "QuestionID": "QID20"
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID21",
+        "SecondaryAttribute": "선호하시는 연락 일정(요일)을 모두 선택해 주세요 *복수 응답 가능",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "<span style=\"font-size:19px;\"><span style=\"color:#3498db;\"><strong>선호하시는 연락 일정(요일)</strong></span>을 <strong>모두 선택</strong>해 주세요</span><br />\n<span style=\"font-size:16px;\"><span style=\"color:#e67e22;\"><strong>*복수 응답 가능</strong></span></span>",
+          "DefaultChoices": false,
+          "DataExportTag": "L2",
+          "QuestionID": "QID21",
+          "QuestionType": "MC",
+          "Selector": "MAVR",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText",
+            "LabelPosition": "BELOW",
+            "NumColumns": 2
+          },
+          "QuestionDescription": "선호하시는 연락 일정(요일)을 모두 선택해 주세요 *복수 응답 가능",
+          "Choices": {
+            "1": {
+              "Display": "월요일"
+            },
+            "2": {
+              "Display": "화요일"
+            },
+            "3": {
+              "Display": "수요일"
+            },
+            "4": {
+              "Display": "목요일"
+            },
+            "5": {
+              "Display": "금요일"
+            }
+          },
+          "ChoiceOrder": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 6,
+          "NextAnswerId": 1,
+          "SubSelector": "TX",
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID22",
+        "SecondaryAttribute": "선호하시는 연락 일정(시간대)을 모두 선택해 주세요 *복수 응답 가능",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "<span style=\"font-size:19px;\"><span style=\"color:#3498db;\"><strong>선호하시는 연락 일정(시간대)</strong></span>을 <strong>모두 선택</strong>해 주세요</span><br>\n<span style=\"font-size:16px;\"><span style=\"color:#e67e22;\"><strong>*복수 응답 가능</strong></span></span>",
+          "DefaultChoices": false,
+          "DataExportTag": "L3",
+          "QuestionType": "MC",
+          "Selector": "MAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "선호하시는 연락 일정(시간대)을 모두 선택해 주세요 *복수 응답 가능",
+          "Choices": {
+            "1": {
+              "Display": "오전 (09:00~12:00)"
+            },
+            "2": {
+              "Display": "오후1 (13:00~15:00)"
+            },
+            "3": {
+              "Display": "오후2 (15:00~19:00)"
+            },
+            "4": {
+              "Display": "기타",
+              "TextEntry": "true"
+            }
+          },
+          "ChoiceOrder": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 5,
+          "NextAnswerId": 1,
+          "QuestionID": "QID22",
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID23",
+        "SecondaryAttribute": "지금까지 설문에 참여해주셔서 감사드립니다! 남기신 정보는 아래와 같습",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "<strong>지금까지 설문에 참여해주셔서 감사드립니다!<br>\n남기신 정보는 아래와 같습니다.<br>\n<br>\n[연락 정보]</strong>\n<ul>\n\t<li><strong>기업명&nbsp;</strong>:&nbsp;${q://QID20/ChoiceTextEntryValue/1}</li>\n\t<li><strong>부서명&nbsp;</strong>:&nbsp;${q://QID20/ChoiceTextEntryValue/2}</li>\n\t<li><strong>성함&nbsp;</strong>:&nbsp;${q://QID20/ChoiceTextEntryValue/4}</li>\n\t<li><strong>직급&nbsp;</strong>:&nbsp;${q://QID20/ChoiceTextEntryValue/3}</li>\n\t<li><strong>휴대전화번호&nbsp;</strong>:&nbsp;${q://QID20/ChoiceTextEntryValue/5}</li>\n\t<li><strong>이메일주소&nbsp;</strong>:&nbsp;${q://QID20/ChoiceTextEntryValue/6}</li>\n</ul>\n<br>\n<strong>[희망 연락 일정]</strong>\n\n<ul>\n\t<li><strong>요일</strong> :&nbsp;${q://QID21/ChoiceGroup/SelectedChoices}</li>\n\t<li><strong>시간대 </strong>:&nbsp;${q://QID22/ChoiceGroup/SelectedChoices}</li>\n</ul>\n<span style=\"color:#3498db;\"><strong>희망하신 일정을 고려하여, 남겨주신 연락처로 '${e://Field/service_name}' 관련 안내 연락을 드릴 예정</strong></span>입니다.",
+          "DefaultChoices": false,
+          "DataExportTag": "정보확인",
+          "QuestionType": "DB",
+          "Selector": "TB",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "지금까지 설문에 참여해주셔서 감사드립니다! 남기신 정보는 아래와 같습니다. [연락 정보] 기업명 : ${q://QID20/ChoiceTextEntryValue/1} 부서명 :...",
+          "ChoiceOrder": [],
+          "Validation": {
+            "Settings": {
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID23"
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID3",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "SQ1",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID3",
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID4",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "SQ2",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID4",
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID5",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "SQ3",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID5",
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID6",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "SQ4",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID6",
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID7",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "SQ5",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID7",
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID8",
+        "SecondaryAttribute": "본 질문",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "본 질문",
+          "DefaultChoices": false,
+          "DataExportTag": "Q1",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "본 질문",
+          "Choices": {
+            "1": {
+              "Display": "선택 1"
+            },
+            "2": {
+              "Display": "선택 2"
+            },
+            "3": {
+              "Display": "선택 3"
+            },
+            "4": {
+              "Display": "스크린 아웃"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 5,
+          "NextAnswerId": 1,
+          "QuestionID": "QID8",
+          "DynamicChoicesData": [],
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "SQ",
+        "PrimaryAttribute": "QID9",
+        "SecondaryAttribute": "질문 텍스트를 작성하려면 클릭",
+        "TertiaryAttribute": null,
+        "Payload": {
+          "QuestionText": "질문 텍스트를 작성하려면 클릭",
+          "DefaultChoices": false,
+          "DataExportTag": "P1-1",
+          "QuestionType": "MC",
+          "Selector": "SAVR",
+          "SubSelector": "TX",
+          "DataVisibility": {
+            "Private": false,
+            "Hidden": false
+          },
+          "Configuration": {
+            "QuestionDescriptionOption": "UseText"
+          },
+          "QuestionDescription": "질문 텍스트를 작성하려면 클릭",
+          "Choices": {
+            "1": {
+              "Display": "1 선택 항목을 작성하려면 클릭"
+            },
+            "2": {
+              "Display": "2 선택 항목을 작성하려면 클릭"
+            },
+            "3": {
+              "Display": "3 선택 항목을 작성하려면 클릭"
+            }
+          },
+          "ChoiceOrder": [
+            "1",
+            "2",
+            "3"
+          ],
+          "Validation": {
+            "Settings": {
+              "ForceResponse": "ON",
+              "ForceResponseType": "ON",
+              "Type": "None"
+            }
+          },
+          "GradingData": [],
+          "Language": [],
+          "NextChoiceId": 4,
+          "NextAnswerId": 1,
+          "QuestionID": "QID9",
+          "DisplayLogic": {
+            "0": {
+              "0": {
+                "ChoiceLocator": "q://QID8/SelectableChoice/1",
+                "Description": "<span class=\"ConjDesc\">만약</span> <span class=\"QuestionDesc\">본 질문</span> <span class=\"LeftOpDesc\">선택 1</span> <span class=\"OpDesc\">선택됨</span> ",
+                "LeftOperand": "q://QID8/SelectableChoice/1",
+                "LogicType": "Question",
+                "Operator": "Selected",
+                "QuestionID": "QID8",
+                "QuestionIDFromLocator": "QID8",
+                "QuestionIsInLoop": "no",
+                "Type": "Expression"
+              },
+              "Type": "If"
+            },
+            "Type": "BooleanExpression",
+            "inPage": false
+          },
+          "RecodeValues": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      {
+        "SurveyID": "SV_5peZJZ9NUWpiiFw",
+        "Element": "STAT",
+        "PrimaryAttribute": "Survey Statistics",
+        "SecondaryAttribute": null,
+        "TertiaryAttribute": null,
+        "Payload": {
+          "MobileCompatible": true,
+          "ID": "Survey Statistics"
+        }
+      }
+    ]
+  }
